@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "alpinejs": "^3.17.6",
+    "tailwindcss": "^4.3.5"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
